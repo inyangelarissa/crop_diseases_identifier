@@ -12,14 +12,14 @@ cycle: data acquisition, preprocessing, model training, evaluation, a retraining
 pipeline with an automatic trigger, an API, a monitoring/diagnosis dashboard, cloud
 deployment, and load testing.
 
-- **Video demo:** https://youtu.be/vBW5tPEhjfg
+- **Video demo:**https://youtu.be/WppcvD97QSc
 - **Live app:** https://maize-disease-indetifier.streamlit.app/
 - **Flood/load test results:** see `LOCUST_RESULTS.md` — summary below
 
 ## Project structure
 
 ```
-crop_disease_indetifier/
+crop_diseases_indetifier/
 ├── README.md                   
 ├── STREAMLIT_DEPLOYMENT.md      
 ├── DEPLOYMENT.md                
@@ -72,8 +72,8 @@ to actually be in git for retraining to work on the deployed app).
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/inyangelarissa/crop_disease_indetifier.git
-cd crop_disease_indetifier
+git clone https://github.com/inyangelarissa/crop_diseases_indetifier.git
+cd crop_diseases_indetifier
 python -m venv .venv
 source .venv/Scripts/activate      # Windows Git Bash
 pip install -r requirements.txt
